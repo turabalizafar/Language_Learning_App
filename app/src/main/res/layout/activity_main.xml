@@ -1,17 +1,110 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="16dp"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".activities.MainActivity">
 
     <TextView
-        android:id="@+id/textView2"
-        android:layout_width="112dp"
-        android:layout_height="45dp"
-        android:text="Lingua"
-        tools:layout_editor_absoluteX="55dp"
-        tools:layout_editor_absoluteY="55dp" />
+        android:id="@+id/tvWelcome"
+        android:text="Welcome"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginLeft="8dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <GridLayout
+        android:id="@+id/gridCards"
+        android:layout_marginTop="48dp"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/tvWelcome"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardVocabulary"
+            android:layout_width="0dp"
+            android:layout_height="160dp"
+            app:cardCornerRadius="12dp"
+            android:layout_margin="8dp"
+            app:cardElevation="6dp"
+            android:layout_row="0"
+            android:layout_column="0">
+
+            <LinearLayout android:orientation="vertical" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:src="@drawable/ic_launcher_background"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/text_view_id"
+                    android:layout_height="wrap_content"
+                    android:layout_width="wrap_content" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardGrammar"
+            android:layout_width="0dp"
+            android:layout_height="160dp"
+            app:cardCornerRadius="12dp"
+            android:layout_margin="8dp"
+            app:cardElevation="6dp"
+            android:layout_row="0"
+            android:layout_column="1">
+
+            <LinearLayout android:orientation="vertical" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:src="@drawable/ic_launcher_background" android:layout_width="48dp" android:layout_height="48dp" />
+                <TextView android:text="Grammar"   android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="8dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardFlashcards"
+            android:layout_width="0dp"
+            android:layout_height="160dp"
+            app:cardCornerRadius="12dp"
+            android:layout_margin="8dp"
+            app:cardElevation="6dp"
+            android:layout_row="1"
+            android:layout_column="0">
+
+            <LinearLayout android:orientation="vertical" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:src="@drawable/ic_launcher_background" android:layout_width="48dp" android:layout_height="48dp" />
+                <TextView android:text="Flashcards"   android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="8dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardQuiz"
+            android:layout_width="0dp"
+            android:layout_height="160dp"
+            app:cardCornerRadius="12dp"
+            android:layout_margin="8dp"
+            app:cardElevation="6dp"
+            android:layout_row="1"
+            android:layout_column="1">
+
+            <LinearLayout android:orientation="vertical" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:src="@drawable/ic_launcher_background" android:layout_width="48dp" android:layout_height="48dp" />
+                <TextView android:text="Quiz"   android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="8dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </GridLayout>
+
 </androidx.constraintlayout.widget.ConstraintLayout>

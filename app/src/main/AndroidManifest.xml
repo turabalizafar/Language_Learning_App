@@ -20,6 +20,13 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity android:name=".activities.Language_Selection_Activity" />
+        <activity android:name=".activities.LoginActivity" />
+        <activity android:name=".activities.SignupActivity" />
+        <activity android:name=".activities.Flash_card_activity" />
+        <activity android:name=".activities.Quiz_activity" />
+        <activity android:name=".activities.Progress" />
+
     </application>
 
 </manifest>
