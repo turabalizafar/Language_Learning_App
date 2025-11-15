@@ -1,0 +1,4 @@
+package com.example.languagelearningapp.utils;
+
+public class Constants {
+}
